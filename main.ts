@@ -20,7 +20,9 @@
 //      words. Wins because every horoscope cliche collapses into the same
 //      joke: the lucky numbers are red, the moon is a rug, and even the
 //      fortune-teller is broke. Three omens, one punchline, nothing wasted.
-// Running the program prints that one line, and nothing else.
+// Running the program prints that one line, and nothing else. (Revised
+// twice: first held in a list, then returned to this direct form — the
+// printed line never changed.)
 
 const line =
   "This week, your wallet's lucky numbers are all red, its moon is a rug, and its horoscope filed for bankruptcy.";
